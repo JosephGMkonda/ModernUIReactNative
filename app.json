@@ -4,6 +4,7 @@
     "slug": "modern-ui-app",
     "version": "1.0.0",
     "orientation": "portrait",
+    "newArchEnabled": true,
     "icon": "./assets/images/icon.png",
     "scheme": "modernuiapp",
     "userInterfaceStyle": "automatic",
@@ -17,7 +18,10 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "enableProguard": true,
+      "jsEngine": "hermes",
+      "predictiveBackGestureEnabled": false,
+      "package": "com.josemkonda.modernuiapp"
     },
     "web": {
       "output": "static",
@@ -30,7 +34,7 @@
         {
           "backgroundColor": "#208AEF",
           "android": {
-            "image": "./assets/images/splash-icon.png",
+            "image": "./assets/NBS.png",
             "imageWidth": 76
           }
         }
@@ -39,6 +43,12 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "892e5a7f-89f7-4e68-8fcb-5a09e521901d"
+      }
     }
   }
 }
